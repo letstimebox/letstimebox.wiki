@@ -1,1 +1,1 @@
-[Glossar](Glossar)
+* [Glossar](Glossar)
