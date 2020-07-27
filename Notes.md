@@ -1,0 +1,1 @@
+Slider React Component: https://material-ui.com/components/slider/
